@@ -68,4 +68,7 @@ first.
 
 
 This is an idea-stage document. Publishing it here does not select either track, and there is no implementation, benchmark, or study behind it yet. See `framing-and-limitations.md` before citing or building on it.
+
+The work on this repository is tracked in its [issues](https://github.com/irvan-putra/anyam/issues).
+
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
